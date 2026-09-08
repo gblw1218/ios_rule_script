@@ -15,17 +15,17 @@ ChinaMax排除相关IP规则版本
 
 ## 规则统计
 
-最后更新时间：2026-08-18 02:32:23
+最后更新时间：2026-09-08 05:05:16
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| HOST | 296  | 
+| HOST | 267  | 
 | HOST-KEYWORD | 13  | 
-| HOST-SUFFIX | 111011  | 
+| HOST-SUFFIX | 110725  | 
 | HOST-WILDCARD | 1  | 
 | USER-AGENT | 65  | 
-| TOTAL | 111386  | 
+| TOTAL | 111071  | 
 
 
 ## QuantumultX 

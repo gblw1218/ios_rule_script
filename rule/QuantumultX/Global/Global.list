@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-08-20 02:27:20
-# HOST: 784
+# UPDATED: 2026-09-08 05:03:28
+# HOST: 785
 # HOST-KEYWORD: 36
-# HOST-SUFFIX: 34759
+# HOST-SUFFIX: 34797
 # IP-CIDR: 112
 # IP6-CIDR: 4
 # USER-AGENT: 46
-# TOTAL: 35741
+# TOTAL: 35780
 HOST,1password.drift.click,Global
 HOST,3dns-1.adobe.com,Global
 HOST,3dns-2.adobe.com,Global
@@ -288,6 +288,7 @@ HOST,img-s-msn-com.akamaized.net,Global
 HOST,impala-media-production.s3.amazonaws.com,Global
 HOST,imperial.insendi.com,Global
 HOST,lab.skk.moe,Global
+HOST,lastfm-img.freetls.fastly.net,Global
 HOST,lastfm.freetls.fastly.net,Global
 HOST,lazer.ppy.sh,Global
 HOST,lgcscc-hamivideo2.cdn.hinet.net,Global
@@ -1172,6 +1173,7 @@ HOST-SUFFIX,592r.com,Global
 HOST-SUFFIX,59mvmv.com,Global
 HOST-SUFFIX,5axis-machining.com,Global
 HOST-SUFFIX,5beatsbydre.com,Global
+HOST-SUFFIX,5ch.io,Global
 HOST-SUFFIX,5ch.net,Global
 HOST-SUFFIX,5fang.cc,Global
 HOST-SUFFIX,5itv.tv,Global
@@ -1316,6 +1318,7 @@ HOST-SUFFIX,9anime.cz,Global
 HOST-SUFFIX,9anime.id,Global
 HOST-SUFFIX,9anime.to,Global
 HOST-SUFFIX,9anime.ws,Global
+HOST-SUFFIX,9cao9.com,Global
 HOST-SUFFIX,9ccms.me,Global
 HOST-SUFFIX,9cdn.net,Global
 HOST-SUFFIX,9hentai.ru,Global
@@ -1549,6 +1552,7 @@ HOST-SUFFIX,adguard.com,Global
 HOST-SUFFIX,adguard.info,Global
 HOST-SUFFIX,adguard.io,Global
 HOST-SUFFIX,adguardaccount.com,Global
+HOST-SUFFIX,adguardaccount.net,Global
 HOST-SUFFIX,adguardcdn.com,Global
 HOST-SUFFIX,adguardvpn.com,Global
 HOST-SUFFIX,adhelpnews.com,Global
@@ -2405,6 +2409,7 @@ HOST-SUFFIX,amazonstudiosguilds.com,Global
 HOST-SUFFIX,amazontrust.com,Global
 HOST-SUFFIX,amazonvideo.cc,Global
 HOST-SUFFIX,amazonvideodirect.com,Global
+HOST-SUFFIX,amazonwebservices.com,Global
 HOST-SUFFIX,amazonworkdocs.com,Global
 HOST-SUFFIX,ambs.ac.uk,Global
 HOST-SUFFIX,amc.com,Global
@@ -4570,6 +4575,7 @@ HOST-SUFFIX,blackandstacked.com,Global
 HOST-SUFFIX,blackboxgames.com,Global
 HOST-SUFFIX,blackburn.ac.uk,Global
 HOST-SUFFIX,blackcountryandmarchesiot.ac.uk,Global
+HOST-SUFFIX,blackedraw.com,Global
 HOST-SUFFIX,blackfridaydrebeatsnew.com,Global
 HOST-SUFFIX,blackfridaydrebeatsshop.com,Global
 HOST-SUFFIX,blackhomeporn.com,Global
@@ -6255,7 +6261,6 @@ HOST-SUFFIX,chasestudy.ac.uk,Global
 HOST-SUFFIX,chatango.com,Global
 HOST-SUFFIX,chatgpt.com,Global
 HOST-SUFFIX,chatgpt.livekit.cloud,Global
-HOST-SUFFIX,chatgpt.site,Global
 HOST-SUFFIX,chatgptvideo.xyz,Global
 HOST-SUFFIX,chatgptvideob.buzz,Global
 HOST-SUFFIX,chatsex.xxx,Global
@@ -7171,7 +7176,6 @@ HOST-SUFFIX,cta-observatory.ac.uk,Global
 HOST-SUFFIX,ctan.org,Global
 HOST-SUFFIX,ctc.ac.uk,Global
 HOST-SUFFIX,ctcrm.ac.uk,Global
-HOST-SUFFIX,ctee.com.tw,Global
 HOST-SUFFIX,ctfassets.net,Global
 HOST-SUFFIX,ctg.ac.uk,Global
 HOST-SUFFIX,ctk.ac.uk,Global
@@ -8317,6 +8321,7 @@ HOST-SUFFIX,drdreprobeatssale.com,Global
 HOST-SUFFIX,dream-cdt.ac.uk,Global
 HOST-SUFFIX,dreambmw.ca,Global
 HOST-SUFFIX,dreamforce.com,Global
+HOST-SUFFIX,dreamgen.com,Global
 HOST-SUFFIX,dreammovies.com,Global
 HOST-SUFFIX,dreamorder.com,Global
 HOST-SUFFIX,dreamteamfc.com,Global
@@ -9890,6 +9895,7 @@ HOST-SUFFIX,fans-here.com,Global
 HOST-SUFFIX,fans17.com,Global
 HOST-SUFFIX,fans66.tw,Global
 HOST-SUFFIX,fansking.tw,Global
+HOST-SUFFIX,fansly.com,Global
 HOST-SUFFIX,fansnudes.com,Global
 HOST-SUFFIX,fansone.co,Global
 HOST-SUFFIX,fanspot.jp,Global
@@ -10911,6 +10917,8 @@ HOST-SUFFIX,gashe.ac.uk,Global
 HOST-SUFFIX,gastrointestinalexam.com,Global
 HOST-SUFFIX,gate.ac.uk,Global
 HOST-SUFFIX,gate.cc,Global
+HOST-SUFFIX,gate.tv,Global
+HOST-SUFFIX,gateapi.io,Global
 HOST-SUFFIX,gatedata.org,Global
 HOST-SUFFIX,gateimg.com,Global
 HOST-SUFFIX,gateio.live,Global
@@ -11707,6 +11715,7 @@ HOST-SUFFIX,h-top.supertop-100.com,Global
 HOST-SUFFIX,h-webtoon.com,Global
 HOST-SUFFIX,h0930.com,Global
 HOST-SUFFIX,h18ani1.vip,Global
+HOST-SUFFIX,h264.io,Global
 HOST-SUFFIX,h2o.ai,Global
 HOST-SUFFIX,h2porn.com,Global
 HOST-SUFFIX,habr.com,Global
@@ -12067,7 +12076,6 @@ HOST-SUFFIX,hentai.name,Global
 HOST-SUFFIX,hentai.pink,Global
 HOST-SUFFIX,hentai.pro,Global
 HOST-SUFFIX,hentai.toys,Global
-HOST-SUFFIX,hentai.tv,Global
 HOST-SUFFIX,hentai0.com,Global
 HOST-SUFFIX,hentai01.com,Global
 HOST-SUFFIX,hentai2.net,Global
@@ -12553,7 +12561,6 @@ HOST-SUFFIX,hp-invent.info,Global
 HOST-SUFFIX,hp-mns.com,Global
 HOST-SUFFIX,hp-printing.com,Global
 HOST-SUFFIX,hp-webplatform.com,Global
-HOST-SUFFIX,hp-ww.com,Global
 HOST-SUFFIX,hp.company,Global
 HOST-SUFFIX,hp.io,Global
 HOST-SUFFIX,hp3d.com,Global
@@ -16605,6 +16612,7 @@ HOST-SUFFIX,milfthreesomes.com,Global
 HOST-SUFFIX,milftube.pro,Global
 HOST-SUFFIX,milftugs.com,Global
 HOST-SUFFIX,milfvr.com,Global
+HOST-SUFFIX,milfy.com,Global
 HOST-SUFFIX,milfzr.com,Global
 HOST-SUFFIX,miliav.com,Global
 HOST-SUFFIX,milkmanbook.com,Global
@@ -18171,11 +18179,12 @@ HOST-SUFFIX,nichost.ru,Global
 HOST-SUFFIX,nicis.ac.uk,Global
 HOST-SUFFIX,nickscipio.com,Global
 HOST-SUFFIX,nicky.xxx,Global
+HOST-SUFFIX,nico.ms,Global
+HOST-SUFFIX,nicochannel.jp,Global
 HOST-SUFFIX,nicodic.jp,Global
 HOST-SUFFIX,nicolepeters.com,Global
 HOST-SUFFIX,nicomanga.jp,Global
 HOST-SUFFIX,niconico.com,Global
-HOST-SUFFIX,nicoseiga.jp,Global
 HOST-SUFFIX,niees.ac.uk,Global
 HOST-SUFFIX,niesr.ac.uk,Global
 HOST-SUFFIX,night.livedoor.biz,Global
@@ -18502,6 +18511,7 @@ HOST-SUFFIX,northumberland.ac.uk,Global
 HOST-SUFFIX,northumbria.ac.uk,Global
 HOST-SUFFIX,norton.com,Global
 HOST-SUFFIX,norwichresearchpark.ac.uk,Global
+HOST-SUFFIX,notegpt.io,Global
 HOST-SUFFIX,noticias-rt.com,Global
 HOST-SUFFIX,notimundo.press,Global
 HOST-SUFFIX,notion-static.com,Global
@@ -18525,6 +18535,7 @@ HOST-SUFFIX,nottinghamknowledge.ac.uk,Global
 HOST-SUFFIX,nottinghamtrentadfs.ac.uk,Global
 HOST-SUFFIX,nottm-coll.ac.uk,Global
 HOST-SUFFIX,nottsmaternity.ac.uk,Global
+HOST-SUFFIX,novelai.net,Global
 HOST-SUFFIX,novella.ac.uk,Global
 HOST-SUFFIX,noveltrove.com,Global
 HOST-SUFFIX,novids.com,Global
@@ -19257,6 +19268,7 @@ HOST-SUFFIX,ouroath.com,Global
 HOST-SUFFIX,oursexgames.com,Global
 HOST-SUFFIX,ourshdtv.com,Global
 HOST-SUFFIX,ourshemales.com,Global
+HOST-SUFFIX,ouryahoo.com,Global
 HOST-SUFFIX,oustudios.ac.uk,Global
 HOST-SUFFIX,out-app-purchase.com,Global
 HOST-SUFFIX,outbound.io,Global
@@ -21236,6 +21248,7 @@ HOST-SUFFIX,reload.ac.uk,Global
 HOST-SUFFIX,relu.ac.uk,Global
 HOST-SUFFIX,rememberingslavery.ac.uk,Global
 HOST-SUFFIX,remirepo.net,Global
+HOST-SUFFIX,remna.st,Global
 HOST-SUFFIX,rems-cdt.ac.uk,Global
 HOST-SUFFIX,renaissanceskin.ac.uk,Global
 HOST-SUFFIX,rencapbank.ru,Global
@@ -21869,7 +21882,6 @@ HOST-SUFFIX,sayeasy.eu,Global
 HOST-SUFFIX,saynow.com,Global
 HOST-SUFFIX,sb-mobile.jp,Global
 HOST-SUFFIX,sb-telecom.net,Global
-HOST-SUFFIX,sb.sb,Global
 HOST-SUFFIX,sb24.com,Global
 HOST-SUFFIX,sbank.ir,Global
 HOST-SUFFIX,sbc.ac.uk,Global
@@ -22801,6 +22813,7 @@ HOST-SUFFIX,slandr.net,Global
 HOST-SUFFIX,slashdot.org,Global
 HOST-SUFFIX,slavbank.ru,Global
 HOST-SUFFIX,slavicstar.com,Global
+HOST-SUFFIX,slayed.com,Global
 HOST-SUFFIX,slc.ac.uk,Global
 HOST-SUFFIX,slc.tl,Global
 HOST-SUFFIX,slcollege.ac.uk,Global
@@ -23738,7 +23751,6 @@ HOST-SUFFIX,superstation.com.tw,Global
 HOST-SUFFIX,superstem.ac.uk,Global
 HOST-SUFFIX,supertop.co,Global
 HOST-SUFFIX,superuser.com,Global
-HOST-SUFFIX,supjav.com,Global
 HOST-SUFFIX,supply-chain.ac.uk,Global
 HOST-SUFFIX,supplybestjerseys.com,Global
 HOST-SUFFIX,support-uber.com,Global
@@ -23957,7 +23969,6 @@ HOST-SUFFIX,tachusz.xyz,Global
 HOST-SUFFIX,tagapie.com.tw,Global
 HOST-SUFFIX,tagbank.ru,Global
 HOST-SUFFIX,tags.ac.uk,Global
-HOST-SUFFIX,taiav.com,Global
 HOST-SUFFIX,taiko.xyz,Global
 HOST-SUFFIX,tail-f.com,Global
 HOST-SUFFIX,tailf.com,Global
@@ -23980,6 +23991,7 @@ HOST-SUFFIX,takporn.com,Global
 HOST-SUFFIX,talantix.ru,Global
 HOST-SUFFIX,talentlens.com,Global
 HOST-SUFFIX,taleofthenight.com,Global
+HOST-SUFFIX,talkai.info,Global
 HOST-SUFFIX,talkinghealthmatters.ac.uk,Global
 HOST-SUFFIX,talkingkotlin.com,Global
 HOST-SUFFIX,talksport.com,Global
@@ -24608,6 +24620,7 @@ HOST-SUFFIX,topcuckolds.com,Global
 HOST-SUFFIX,toperoticartsites.com,Global
 HOST-SUFFIX,topescort.nl,Global
 HOST-SUFFIX,topescortbabes.com,Global
+HOST-SUFFIX,topexhib.net,Global
 HOST-SUFFIX,topface.com,Global
 HOST-SUFFIX,topfantasyart.com,Global
 HOST-SUFFIX,topfreepornvideos.com,Global
@@ -24914,6 +24927,7 @@ HOST-SUFFIX,turkeyblocks.org,Global
 HOST-SUFFIX,turn.livekit.cloud,Global
 HOST-SUFFIX,tusco.ru,Global
 HOST-SUFFIX,tushy.com,Global
+HOST-SUFFIX,tushyraw.com,Global
 HOST-SUFFIX,tuta.com,Global
 HOST-SUFFIX,tuta.io,Global
 HOST-SUFFIX,tutamail.com,Global
@@ -25995,6 +26009,7 @@ HOST-SUFFIX,vital.ac.uk,Global
 HOST-SUFFIX,vitukali.com,Global
 HOST-SUFFIX,vivaxnxx.com,Global
 HOST-SUFFIX,vixen.com,Global
+HOST-SUFFIX,vixengroup.com,Global
 HOST-SUFFIX,vixvids.to,Global
 HOST-SUFFIX,viznet.ac.uk,Global
 HOST-SUFFIX,vk-apps.com,Global
@@ -27755,6 +27770,7 @@ HOST-SUFFIX,yahoo.ws,Global
 HOST-SUFFIX,yahoodns.net,Global
 HOST-SUFFIX,yahoofinance.com,Global
 HOST-SUFFIX,yahoohealth.com,Global
+HOST-SUFFIX,yahooinc.com,Global
 HOST-SUFFIX,yahoomusic.com,Global
 HOST-SUFFIX,yahoosportsbook.com,Global
 HOST-SUFFIX,yaklass.ru,Global
@@ -28408,6 +28424,8 @@ HOST-SUFFIX,10beasts.net,Global
 HOST-SUFFIX,10conditionsoflove.com,Global
 HOST-SUFFIX,10musume.com,Global
 HOST-SUFFIX,111666.best,Global
+HOST-SUFFIX,123av.com,Global
+HOST-SUFFIX,123av.me,Global
 HOST-SUFFIX,123rf.com,Global
 HOST-SUFFIX,12bet.com,Global
 HOST-SUFFIX,12vpn.com,Global
@@ -28781,6 +28799,7 @@ HOST-SUFFIX,apetube.com,Global
 HOST-SUFFIX,api.ai,Global
 HOST-SUFFIX,api.mixpanel.com,Global
 HOST-SUFFIX,api.moomoobull.com,Global
+HOST-SUFFIX,api.shuaiapi.com,Global
 HOST-SUFFIX,apiary.io,Global
 HOST-SUFFIX,apigee.com,Global
 HOST-SUFFIX,apk-dl.com,Global
@@ -29236,6 +29255,7 @@ HOST-SUFFIX,breakgfw.com,Global
 HOST-SUFFIX,breaking911.com,Global
 HOST-SUFFIX,breakingtweets.com,Global
 HOST-SUFFIX,breakwall.net,Global
+HOST-SUFFIX,briarproject.org,Global
 HOST-SUFFIX,briefdream.com,Global
 HOST-SUFFIX,briian.com,Global
 HOST-SUFFIX,brill.com,Global
@@ -29454,6 +29474,7 @@ HOST-SUFFIX,chaos.social,Global
 HOST-SUFFIX,chapm25.com,Global
 HOST-SUFFIX,character.ai,Global
 HOST-SUFFIX,chat.com,Global
+HOST-SUFFIX,chatgpt.site,Global
 HOST-SUFFIX,chatnook.com,Global
 HOST-SUFFIX,chatpdf.com,Global
 HOST-SUFFIX,chaturbate.com,Global
@@ -29741,6 +29762,7 @@ HOST-SUFFIX,csuchen.de,Global
 HOST-SUFFIX,csw.org.uk,Global
 HOST-SUFFIX,ct.org.tw,Global
 HOST-SUFFIX,ctao.org,Global
+HOST-SUFFIX,ctee.com.tw,Global
 HOST-SUFFIX,ctfriend.net,Global
 HOST-SUFFIX,ctinets.com,Global
 HOST-SUFFIX,ctinews.com,Global
@@ -30723,6 +30745,7 @@ HOST-SUFFIX,getjetso.com,Global
 HOST-SUFFIX,getlantern.org,Global
 HOST-SUFFIX,getmalus.com,Global
 HOST-SUFFIX,getmdl.io,Global
+HOST-SUFFIX,getmonero.org,Global
 HOST-SUFFIX,getoutline.org,Global
 HOST-SUFFIX,getpricetag.com,Global
 HOST-SUFFIX,getsession.org,Global
@@ -31271,6 +31294,7 @@ HOST-SUFFIX,helpster.de,Global
 HOST-SUFFIX,helpzhuling.org,Global
 HOST-SUFFIX,hembed.com,Global
 HOST-SUFFIX,hentai.to,Global
+HOST-SUFFIX,hentai.tv,Global
 HOST-SUFFIX,hentaitube.tv,Global
 HOST-SUFFIX,hentaivideoworld.com,Global
 HOST-SUFFIX,heqinglian.net,Global
@@ -31317,6 +31341,7 @@ HOST-SUFFIX,himemix.com,Global
 HOST-SUFFIX,himemix.net,Global
 HOST-SUFFIX,hindustantimes.com,Global
 HOST-SUFFIX,hinet.net,Global
+HOST-SUFFIX,historylines.net,Global
 HOST-SUFFIX,hitbtc.com,Global
 HOST-SUFFIX,hitomi.la,Global
 HOST-SUFFIX,hitun.io,Global
@@ -31933,6 +31958,7 @@ HOST-SUFFIX,kinokuniya.com,Global
 HOST-SUFFIX,kir.jp,Global
 HOST-SUFFIX,kissjav.com,Global
 HOST-SUFFIX,kiwi.kz,Global
+HOST-SUFFIX,kiwix.org,Global
 HOST-SUFFIX,kk-whys.co.jp,Global
 HOST-SUFFIX,kkbox.com,Global
 HOST-SUFFIX,kknews.cc,Global
@@ -32083,6 +32109,7 @@ HOST-SUFFIX,linode.com,Global
 HOST-SUFFIX,linpie.com,Global
 HOST-SUFFIX,linux.do,Global
 HOST-SUFFIX,linux.org.hk,Global
+HOST-SUFFIX,linux.sb,Global
 HOST-SUFFIX,linuxtoy.org,Global
 HOST-SUFFIX,lionsroar.com,Global
 HOST-SUFFIX,lipuman.com,Global
@@ -32262,6 +32289,7 @@ HOST-SUFFIX,maxing.jp,Global
 HOST-SUFFIX,mayimayi.com,Global
 HOST-SUFFIX,mcadforums.com,Global
 HOST-SUFFIX,mcaf.ee,Global
+HOST-SUFFIX,mceindex.com,Global
 HOST-SUFFIX,mcfog.com,Global
 HOST-SUFFIX,mcreasite.com,Global
 HOST-SUFFIX,mcusercontent.com,Global
@@ -32706,6 +32734,7 @@ HOST-SUFFIX,nhncorp.jp,Global
 HOST-SUFFIX,nianticlabs.com,Global
 HOST-SUFFIX,nic.google,Global
 HOST-SUFFIX,nic.gov,Global
+HOST-SUFFIX,nicoseiga.jp,Global
 HOST-SUFFIX,nicovideo.jp,Global
 HOST-SUFFIX,nighost.org,Global
 HOST-SUFFIX,nightlife141.com,Global
@@ -32863,6 +32892,7 @@ HOST-SUFFIX,oklink.com,Global
 HOST-SUFFIX,okpool.me,Global
 HOST-SUFFIX,okx.com,Global
 HOST-SUFFIX,old-cat.net,Global
+HOST-SUFFIX,oldmapsonline.org,Global
 HOST-SUFFIX,olehdtv.com,Global
 HOST-SUFFIX,olelive.com,Global
 HOST-SUFFIX,olevod.com,Global
@@ -33500,6 +33530,7 @@ HOST-SUFFIX,roadshow.hk,Global
 HOST-SUFFIX,roblox.com,Global
 HOST-SUFFIX,roboforex.com,Global
 HOST-SUFFIX,robustnessiskey.com,Global
+HOST-SUFFIX,roc-taiwan.org,Global
 HOST-SUFFIX,rocket-inc.net,Global
 HOST-SUFFIX,rocket.chat,Global
 HOST-SUFFIX,rocketbbs.com,Global
@@ -33515,6 +33546,7 @@ HOST-SUFFIX,rosechina.net,Global
 HOST-SUFFIX,rotten.com,Global
 HOST-SUFFIX,rou.video,Global
 HOST-SUFFIX,roucdn.link,Global
+HOST-SUFFIX,roushuwo.com,Global
 HOST-SUFFIX,rpglogs.com,Global
 HOST-SUFFIX,rsdlmonitor.com,Global
 HOST-SUFFIX,rsf-chinese.org,Global
@@ -33591,6 +33623,7 @@ HOST-SUFFIX,saveuighur.org,Global
 HOST-SUFFIX,savevid.com,Global
 HOST-SUFFIX,say2.info,Global
 HOST-SUFFIX,sb-cd.com,Global
+HOST-SUFFIX,sb.sb,Global
 HOST-SUFFIX,sbme.me,Global
 HOST-SUFFIX,sbs.com.au,Global
 HOST-SUFFIX,sbti.unun.dev,Global
@@ -34033,6 +34066,7 @@ HOST-SUFFIX,supermariorun.com,Global
 HOST-SUFFIX,superpages.com,Global
 HOST-SUFFIX,supervpn.net,Global
 HOST-SUFFIX,superzooi.com,Global
+HOST-SUFFIX,supjav.com,Global
 HOST-SUFFIX,suppig.net,Global
 HOST-SUFFIX,supremecourt.gov,Global
 HOST-SUFFIX,suprememastertv.com,Global
@@ -34084,6 +34118,7 @@ HOST-SUFFIX,tafm.org,Global
 HOST-SUFFIX,tagwa.org.au,Global
 HOST-SUFFIX,tagwalk.com,Global
 HOST-SUFFIX,tahr.org.tw,Global
+HOST-SUFFIX,taiav.com,Global
 HOST-SUFFIX,tails.net,Global
 HOST-SUFFIX,taipeisociety.org,Global
 HOST-SUFFIX,taipeitimes.com,Global
@@ -34093,6 +34128,7 @@ HOST-SUFFIX,taiwanbible.com,Global
 HOST-SUFFIX,taiwancon.com,Global
 HOST-SUFFIX,taiwandaily.net,Global
 HOST-SUFFIX,taiwandc.org,Global
+HOST-SUFFIX,taiwanembassy.org,Global
 HOST-SUFFIX,taiwanhot.net,Global
 HOST-SUFFIX,taiwanjustice.com,Global
 HOST-SUFFIX,taiwanjustice.net,Global
@@ -35210,11 +35246,13 @@ HOST-SUFFIX,wpoforum.com,Global
 HOST-SUFFIX,wqyd.org,Global
 HOST-SUFFIX,wrchina.org,Global
 HOST-SUFFIX,wretch.cc,Global
+HOST-SUFFIX,write.as,Global
 HOST-SUFFIX,writesonic.com,Global
 HOST-SUFFIX,wsj.com,Global
 HOST-SUFFIX,wsj.net,Global
 HOST-SUFFIX,wsjhk.com,Global
 HOST-SUFFIX,wtbn.org,Global
+HOST-SUFFIX,wtfpass.com,Global
 HOST-SUFFIX,wtfpeople.com,Global
 HOST-SUFFIX,wuerkaixi.com,Global
 HOST-SUFFIX,wufafangwen.com,Global
@@ -35243,6 +35281,7 @@ HOST-SUFFIX,x1949x.com,Global
 HOST-SUFFIX,x24hr.com,Global
 HOST-SUFFIX,x365x.com,Global
 HOST-SUFFIX,x3guide.com,Global
+HOST-SUFFIX,x86.fr,Global
 HOST-SUFFIX,xanga.com,Global
 HOST-SUFFIX,xbabe.com,Global
 HOST-SUFFIX,xbookcn.com,Global

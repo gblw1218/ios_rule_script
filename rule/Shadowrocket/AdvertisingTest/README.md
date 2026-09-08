@@ -21,17 +21,17 @@
 
 ## 规则统计
 
-最后更新时间：2026-08-20 02:25:15
+最后更新时间：2026-09-08 05:01:16
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 13161  | 
+| DOMAIN | 13163  | 
 | DOMAIN-KEYWORD | 280  | 
-| DOMAIN-SUFFIX | 289407  | 
+| DOMAIN-SUFFIX | 294236  | 
 | IP-CIDR | 511  | 
 | URL-REGEX | 14  | 
-| TOTAL | 303373  | 
+| TOTAL | 308204  | 
 
 
 ## Shadowrocket 

@@ -21,20 +21,20 @@
 
 ## 规则统计
 
-最后更新时间：2026-08-20 02:28:30
+最后更新时间：2026-09-08 05:04:42
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 297  | 
+| DOMAIN | 268  | 
 | DOMAIN-KEYWORD | 13  | 
-| DOMAIN-SUFFIX | 111335  | 
+| DOMAIN-SUFFIX | 111051  | 
 | IP-ASN | 1  | 
-| IP-CIDR | 8188  | 
-| IP-CIDR6 | 3976  | 
+| IP-CIDR | 8245  | 
+| IP-CIDR6 | 4212  | 
 | PROCESS-NAME | 12  | 
 | USER-AGENT | 65  | 
-| TOTAL | 123887  | 
+| TOTAL | 123867  | 
 
 
 ## Surge 
