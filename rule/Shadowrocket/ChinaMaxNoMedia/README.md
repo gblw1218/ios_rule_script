@@ -12,18 +12,18 @@ ChinaMaxNoMedia规则由《RULE GENERATOR 规则生成器》自动生成。
 
 ## 规则统计
 
-最后更新时间：2026-10-12 05:24:29
+最后更新时间：2026-10-28 05:43:49
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 267  | 
+| DOMAIN | 270  | 
 | DOMAIN-KEYWORD | 11  | 
-| DOMAIN-SUFFIX | 111190  | 
+| DOMAIN-SUFFIX | 109773  | 
 | IP-ASN | 1  | 
-| IP-CIDR | 12555  | 
+| IP-CIDR | 12556  | 
 | USER-AGENT | 65  | 
-| TOTAL | 124089  | 
+| TOTAL | 122676  | 
 
 
 ## Shadowrocket 

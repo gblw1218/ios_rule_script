@@ -21,19 +21,19 @@
 
 ## 规则统计
 
-最后更新时间：2026-10-12 05:23:20
+最后更新时间：2026-10-28 05:43:04
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 268  | 
+| DOMAIN | 271  | 
 | DOMAIN-KEYWORD | 13  | 
-| DOMAIN-SUFFIX | 111625  | 
+| DOMAIN-SUFFIX | 110207  | 
 | IP-ASN | 1  | 
-| IP-CIDR | 8246  | 
-| IP-CIDR6 | 4309  | 
+| IP-CIDR | 8244  | 
+| IP-CIDR6 | 4312  | 
 | USER-AGENT | 65  | 
-| TOTAL | 124527  | 
+| TOTAL | 123113  | 
 
 
 ## Loon 
